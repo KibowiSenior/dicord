@@ -1,0 +1,212 @@
+{
+  "users": [
+    {
+      "id": "1cc05fdceaa61c78",
+      "username": "senioryt",
+      "displayName": "SENIOR",
+      "passwordHash": "8876148dc2561e76e69502962a27d085b778a33365f0f41e039e53bc1662c48b135351fed9ae4b4ef8721edc5d92e718a12aca117008e666c3ed735ec9d61166",
+      "passwordSalt": "28764e5ce23d7ef42ea6605ee5d2822e8dbde1f20f0f3c0b3a2926918e946268",
+      "avatarColor": "#9B59B6",
+      "bio": "HELLO THERE",
+      "role": "owner",
+      "createdAt": 1774638737299
+    },
+    {
+      "id": "b3bed4fb8b00a8c5",
+      "username": "admin",
+      "displayName": "Server Admin",
+      "passwordHash": "0646f55afcfdb890262e3099a813a2a896a311df1c3b7ae5ca4d6be2dd4c3f63a2392706e8c45dc738b1c0626e513f9be1c64a4d09c653926b66ecbea1c665b1",
+      "passwordSalt": "70e3db63e875616b4f2be0c79e64c812cf01766502b72a9e6a2eb147a395bf5a",
+      "avatarColor": "#FEE75C",
+      "bio": "",
+      "role": "member",
+      "createdAt": 1774638766975
+    },
+    {
+      "id": "de83c2102a533e01",
+      "username": "senior",
+      "displayName": "senior",
+      "passwordHash": "6c98c733d9027616065a6a9a9c5228b4f5e262996928b84784d17080f8d9fb464561d3316e4ce66aadd8620db29f3a6196c558869c0a71f214503facde4e153b",
+      "passwordSalt": "d18002509f6bc536ef86341e85fabac10ef88e7a3d33e1632b7aafa119a5bae8",
+      "avatarColor": "#E67E22",
+      "bio": "",
+      "role": "member",
+      "createdAt": 1774638936839,
+      "avatarUrl": "data:image/jpeg;base64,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"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "c02eb19ba3700d16e0e68bc80d4bb0e2713a266c1bea849d1c28765246fbffbc",
+      "userId": "b3bed4fb8b00a8c5",
+      "createdAt": 1774638766976,
+      "expiresAt": 1775243566976
+    },
+    {
+      "token": "e5799eaadf899be5da6e902bfa84352ecb675cce7659f2617414aeca6777799d",
+      "userId": "b3bed4fb8b00a8c5",
+      "createdAt": 1774638807441,
+      "expiresAt": 1775243607441
+    },
+    {
+      "token": "749b080d81df90377c183f8afa894e768cd84d8fb4313eedd1b6ada692901609",
+      "userId": "b3bed4fb8b00a8c5",
+      "createdAt": 1774638817710,
+      "expiresAt": 1775243617710
+    },
+    {
+      "token": "3be95f14982106030a6825051c91238a2ac193242d91e0a9b92257219d53a941",
+      "userId": "de83c2102a533e01",
+      "createdAt": 1774640049876,
+      "expiresAt": 1775244849876
+    }
+  ],
+  "servers": [
+    {
+      "id": "srv_legacy",
+      "name": "SENIOR",
+      "iconColor": "#5865F2",
+      "ownerId": "1cc05fdceaa61c78",
+      "createdAt": 1774640043698
+    }
+  ],
+  "memberships": [
+    {
+      "userId": "1cc05fdceaa61c78",
+      "serverId": "srv_legacy",
+      "role": "owner",
+      "joinedAt": 1774638737299
+    },
+    {
+      "userId": "b3bed4fb8b00a8c5",
+      "serverId": "srv_legacy",
+      "role": "member",
+      "joinedAt": 1774638766975
+    },
+    {
+      "userId": "de83c2102a533e01",
+      "serverId": "srv_legacy",
+      "role": "member",
+      "joinedAt": 1774638936839
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch_general",
+      "name": "general",
+      "type": "text",
+      "topic": "General chat for everyone",
+      "position": 0,
+      "createdAt": 1000000000000,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_off-topic",
+      "name": "off-topic",
+      "type": "text",
+      "topic": "Anything goes",
+      "position": 1,
+      "createdAt": 1000000000000,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_rules",
+      "name": "rules",
+      "type": "text",
+      "topic": "Server rules and guidelines",
+      "position": 2,
+      "createdAt": 1000000000000,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_voice_general",
+      "name": "General",
+      "type": "voice",
+      "topic": "",
+      "position": 3,
+      "createdAt": 1000000000000,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_voice_team",
+      "name": "Team",
+      "type": "voice",
+      "topic": "",
+      "position": 4,
+      "createdAt": 1000000000000,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_12c5e07e0af00d92",
+      "name": "fdfdfdf",
+      "type": "text",
+      "topic": "",
+      "position": 5,
+      "createdAt": 1774638854025,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_87ddd7ef45ed0b26",
+      "name": "dfsdfsd",
+      "type": "text",
+      "topic": "",
+      "position": 6,
+      "createdAt": 1774638856403,
+      "serverId": "srv_legacy"
+    },
+    {
+      "id": "ch_1e092b94f30f05af",
+      "name": "fsdfsdf",
+      "type": "text",
+      "topic": "",
+      "position": 7,
+      "createdAt": 1774638858108,
+      "serverId": "srv_legacy"
+    }
+  ],
+  "messages": {
+    "ch_off-topic": [
+      {
+        "id": "c6408a95d95aa001",
+        "channelId": "ch_off-topic",
+        "userId": "1cc05fdceaa61c78",
+        "displayName": "senior",
+        "avatarColor": "#9B59B6",
+        "text": "HI",
+        "ts": 1774638902809,
+        "serverId": "srv_legacy"
+      }
+    ],
+    "ch_general": [
+      {
+        "id": "d806617ff2aea196",
+        "channelId": "ch_general",
+        "userId": "de83c2102a533e01",
+        "displayName": "senior",
+        "avatarColor": "#E91E63",
+        "text": "hii",
+        "ts": 1774638947107,
+        "serverId": "srv_legacy"
+      },
+      {
+        "id": "61191bf57f050767",
+        "serverId": "srv_legacy",
+        "channelId": "ch_general",
+        "userId": "de83c2102a533e01",
+        "displayName": "senior",
+        "avatarColor": "#E67E22",
+        "text": "hi",
+        "ts": 1774640905576
+      }
+    ]
+  },
+  "invites": [
+    {
+      "code": "4DA3B77B",
+      "createdBy": "1cc05fdceaa61c78",
+      "uses": 0,
+      "createdAt": 1774639139277,
+      "serverId": "srv_legacy"
+    }
+  ]
+}

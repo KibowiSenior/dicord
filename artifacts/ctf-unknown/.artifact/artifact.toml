@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "CTF UNKNOW"
+version = "1.0.0"
+id = "artifacts/ctf-unknown"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22510
+
+[services.development]
+run = "pnpm --filter @workspace/ctf-unknown run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ctf-unknown", "run", "build" ]
+publicDir = "artifacts/ctf-unknown/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22510"
+BASE_PATH = "/"

@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "Animations for UI elements, modals, and voice speaking indicators"
+  "date-fns": "Formatting chat timestamps"
+  "lucide-react": "Icons for the UI"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes safely"
+  "react-hook-form": "Form handling for name entry and chat"
+  "@hookform/resolvers": "Zod validation resolver"
+  "zod": "Schema validation"
+
+images:
+  - path: "artifacts/ctf-unknown/public/images/ctf-logo.png"
+    description: "A cool, minimalist cyber-security hacker skull logo, neon blue and purple on a transparent background, perfect for a discord server icon"
+    aspect_ratio: "1:1"
+
+notes:
+  - Application relies heavily on standard WebRTC and WebSocket. Missing backend WS implementation will cause it to stay in "Connecting..." state, which is expected until backend is ready.
+  - Using wss:// or ws:// based on location protocol.
+  - Requires microphone permissions.

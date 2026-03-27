@@ -1,0 +1,76 @@
+openapi: 3.1.0
+info:
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: voice
+    description: Voice room operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  /voice/users:
+    get:
+      operationId: getVoiceUsers
+      tags: [voice]
+      summary: Get users in voice channel
+      responses:
+        "200":
+          description: List of users
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VoiceUsersResponse"
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    VoiceUser:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        ping:
+          type: number
+        muted:
+          type: boolean
+        joinedAt:
+          type: number
+      required:
+        - id
+        - name
+        - ping
+        - muted
+        - joinedAt
+    VoiceUsersResponse:
+      type: object
+      properties:
+        users:
+          type: array
+          items:
+            $ref: "#/components/schemas/VoiceUser"
+      required:
+        - users
